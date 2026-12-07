@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Thread Guard: Short threads. Smart handoffs.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F1D"/>
+      <stop offset="1" stop-color="#0B3A36"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.88" cy="0.12" r="0.5">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#0F766E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.12" cy="0.95" r="0.45">
+      <stop offset="0" stop-color="#FB923C" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#glow1)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#glow2)"/>
+
+  <!-- logo tile -->
+  <g transform="translate(70 86)">
+    <rect width="150" height="150" rx="36" fill="#0B1F1D" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <rect x="16" y="16" width="118" height="118" rx="28" fill="url(#tile)"/>
+    <path d="M75 38 L109 50 V80 C109 101 95 113 75 121 C55 113 41 101 41 80 V50 Z" fill="none" stroke="#0B1F1D" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M58 80 C67 66 80 94 94 72" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="94" cy="72" r="4.5" fill="#0F766E"/>
+  </g>
+
+  <!-- name -->
+  <text x="252" y="165" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#FFFFFF">Thread<tspan fill="#FB923C">Guard</tspan></text>
+  <text x="254" y="212" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#99F6E4">Short threads. Smart handoffs.</text>
+  <text x="254" y="252" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#CBD5E1">An agent skill that watches thread size, writes lean replies,</text>
+  <text x="254" y="278" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#CBD5E1">and hands your work to a fresh chat before credit is wasted.</text>
+
+  <!-- pills -->
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <g transform="translate(70 346)"><rect width="130" height="38" rx="19" fill="#FB923C"/><text x="65" y="25" fill="#0B1F1D">Size meter</text></g>
+    <g transform="translate(214 346)"><rect width="150" height="38" rx="19" fill="#2DD4BF"/><text x="75" y="25" fill="#0B1F1D">Lean replies</text></g>
+    <g transform="translate(378 346)"><rect width="164" height="38" rx="19" fill="#FACC15"/><text x="82" y="25" fill="#0B1F1D">Live summary</text></g>
+    <g transform="translate(556 346)"><rect width="168" height="38" rx="19" fill="#0F766E"/><text x="84" y="25" fill="#FFFFFF">Handoff brief</text></g>
+  </g>
+
+  <!-- floating card -->
+  <g transform="translate(860 92)" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <rect width="350" height="216" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <circle cx="30" cy="34" r="6" fill="#FB923C"/>
+    <circle cx="50" cy="34" r="6" fill="#FACC15"/>
+    <circle cx="70" cy="34" r="6" fill="#2DD4BF"/>
+    <text x="28" y="82" font-size="16" fill="#CBD5E1">Thread size (estimate)</text>
+    <text x="28" y="124" font-size="40" font-weight="800" fill="#FFFFFF">72% full</text>
+    <rect x="28" y="142" width="294" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="28" y="142" width="212" height="14" rx="7" fill="#FB923C"/>
+    <rect x="28" y="172" width="200" height="28" rx="14" fill="#FACC15"/>
+    <text x="128" y="191" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1F1D">Heads-up: wrap up soon</text>
+  </g>
+</svg>
