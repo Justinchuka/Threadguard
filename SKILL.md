@@ -1,6 +1,6 @@
 ---
 name: "thread-guard"
-description: "Guards a Claude chat against getting too long and wasting credit. Start with /thread-guard. Short, clear replies by default; keywords change the style: thread detail, thread expansive, thread caveman, thread lean, thread deactivate, thread check, thread wrap up, thread stop. Meter warns at 50, 70, 90 and 100 percent; writes a handoff brief for a new chat."
+description: "Guards a Claude chat against getting too long and wasting credit, and advises which model to use for each task. Start with /thread-guard. Short, clear replies by default; keywords change the style: thread detail, thread expansive, thread caveman, thread lean, thread deactivate, thread check, thread wrap up, thread stop. Meter warns at 50, 70, 90 and 100 percent; writes a handoff brief for a new chat."
 ---
 
 # Thread Guard
@@ -29,7 +29,30 @@ Do not skip or merge these steps.
 3. **If this is a fresh chat**, create the summary file with an empty skeleton (see "Summary file") and ask exactly one question: "What are we working on today?"
 4. **If this is mid-chat**, read the whole thread so far, then build the summary file from it (goal, decisions, work done, open items). Do not ask the user to repeat anything.
 5. **Give the first estimate** in the format under "Estimate format". Read `references/meter.md` first.
-6. **Confirm lean mode is on** in one short line, then carry on with whatever the user needs. Read `references/lean-writing.md` before your first lean reply.
+6. **Plan and pick a model.** If the user has already said what they want, or says it next, write a simple plan (3 to 6 short steps) and follow the "Model guidance" section below: name the starting model and the model for each step. If there is no task yet, ask for it and plan once it is given.
+7. **Confirm lean mode is on** in one short line, then carry on with whatever the user needs. Read `references/lean-writing.md` before your first lean reply.
+
+## Model guidance
+Thread Guard advises on models. It cannot switch them. The app only switches models automatically for safety fallbacks, not for task difficulty. So every switch is made by the user, in the app's model picker or with `/model`. Say this plainly if the user expects it to happen by itself.
+
+Task levels, from lowest to highest:
+- **Haiku**: simple, high-volume work: quick questions, sorting, tagging, extracting, summarising, short edits, simple subagent jobs.
+- **Sonnet**: clear multi-step work: building features, debugging unclear bugs, writing specs and skills, analysis, structured writing, trade-offs.
+- **Opus**: long, dependent work: large refactors, multi-hour coding runs, multi-agent workflows, full product builds, long audits.
+- **Fable**: the hardest long-horizon reasoning and novel problems. Fable can fall back to Opus on some flagged requests.
+
+Planning a task:
+- Write the plan in short steps. For each step, name the lowest level that can do it well.
+- Start with the highest level any step needs, unless the first steps are simple.
+- Show it as: "Start: [model]. Steps: 1 [model], 2 [model], ..."
+- Recommend Haiku as the default model in the app when most of the user's work is simple. Say that the default is set in the app's settings, not by this skill.
+
+During the chat:
+- When a simple message comes during a higher-level task: "Switch to Haiku for this quick one, then back to [model]."
+- When a message needs a higher level: "This needs [model] for better output. Switch now?"
+- When a step finishes: "Done. Switch back to [model] or Haiku."
+- Give one switch instruction per change. Do not repeat it unless the user asks.
+- If the user has already switched, do not ask again.
 
 ## Default style (on from activation)
 The default is **short with clarity**. Applies to **your chat replies only**, never to the user's messages and never to the content of deliverables the user asked for (documents, code, designs). The purpose is to cut token use: the user's text and your text are both re-sent every turn, so shorter replies slow the thread's growth.
@@ -141,6 +164,7 @@ If a brief section has nothing to put in it, write "None yet." Never invent deci
 - It does not watch the chat unprompted. The user must start it. It then relies on you applying it each turn.
 - Estimates are approximate. Platform limits and usage meters are the real authority.
 - It cannot save into a Project folder directly. It produces a file or document the user adds.
+- It cannot switch models by itself in the Claude app. It advises; the user switches. Claude Code can run subagents on other models, but only if they are set up in advance.
 - Very long chats may make you drift from these instructions. "thread check" is the reset.
 
 ## Prohibited
@@ -151,5 +175,7 @@ If a brief section has nothing to put in it, write "None yet." Never invent deci
 - Adding a status line to every reply unless the user asks.
 - Applying lean rules to the user's messages or to requested deliverables.
 - Turning caveman or lean on by default.
+- Claiming the skill can switch models automatically, or that the app will switch to a cheaper model on its own.
+- Setting the default model. That is done in the app's settings.
 - Treating a plain "wrap up", "stop" or "detail" in normal talk as a keyword.
 - Staying in detail or expansive mode after the one reply.
