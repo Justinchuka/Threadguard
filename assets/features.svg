@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Thread Guard has four parts: size meter, lean replies, live summary and handoff brief">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Thread Guard has five parts: size meter, lean replies, model advice, live summary and handoff brief">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1F1D"/>
@@ -11,55 +11,67 @@
   <rect width="1280" height="520" rx="28" fill="url(#bg)"/>
   <rect width="1280" height="520" rx="28" fill="url(#grid)"/>
   <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="640" y="78" text-anchor="middle" font-size="40" font-weight="800" fill="#FFFFFF">Four parts. One command.</text>
+    <text x="640" y="78" text-anchor="middle" font-size="40" font-weight="800" fill="#FFFFFF">Five parts. One command.</text>
     <text x="640" y="116" text-anchor="middle" font-size="20" fill="#99F6E4">Type /thread-guard once. It does the rest.</text>
 
     <!-- card 1 -->
-    <g transform="translate(50 150)">
-      <rect width="272" height="300" rx="22" fill="#FB923C"/>
-      <circle cx="46" cy="52" r="24" fill="#0B1F1D"/>
-      <text x="46" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#FB923C">1</text>
-      <text x="28" y="116" font-size="28" font-weight="800" fill="#0B1F1D">Size meter</text>
-      <text x="28" y="156" font-size="17" fill="#0B1F1D">Estimates how full the</text>
-      <text x="28" y="180" font-size="17" fill="#0B1F1D">thread is from messages,</text>
-      <text x="28" y="204" font-size="17" fill="#0B1F1D">long replies and files.</text>
-      <text x="28" y="248" font-size="17" font-weight="700" fill="#0B1F1D">Warns at 70% and 90%.</text>
+    <g transform="translate(40 150)">
+      <rect width="224" height="300" rx="22" fill="#FB923C"/>
+      <circle cx="42" cy="48" r="22" fill="#0B1F1D"/>
+      <text x="42" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#FB923C">1</text>
+      <text x="22" y="112" font-size="25" font-weight="800" fill="#0B1F1D">Size meter</text>
+      <text x="22" y="150" font-size="16" fill="#0B1F1D">Estimates how full</text>
+      <text x="22" y="174" font-size="16" fill="#0B1F1D">the thread is from</text>
+      <text x="22" y="198" font-size="16" fill="#0B1F1D">messages and files.</text>
+      <text x="22" y="246" font-size="15" font-weight="700" fill="#0B1F1D">Warns at 70% and 90%.</text>
     </g>
 
     <!-- card 2 -->
-    <g transform="translate(346 150)">
-      <rect width="272" height="300" rx="22" fill="#2DD4BF"/>
-      <circle cx="46" cy="52" r="24" fill="#0B1F1D"/>
-      <text x="46" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#2DD4BF">2</text>
-      <text x="28" y="116" font-size="28" font-weight="800" fill="#0B1F1D">Lean replies</text>
-      <text x="28" y="156" font-size="17" fill="#0B1F1D">Short sentences, short</text>
-      <text x="28" y="180" font-size="17" fill="#0B1F1D">words, no filler. Always</text>
-      <text x="28" y="204" font-size="17" fill="#0B1F1D">clear, never cryptic.</text>
-      <text x="28" y="248" font-size="17" font-weight="700" fill="#0B1F1D">Slows thread growth.</text>
+    <g transform="translate(284 150)">
+      <rect width="224" height="300" rx="22" fill="#2DD4BF"/>
+      <circle cx="42" cy="48" r="22" fill="#0B1F1D"/>
+      <text x="42" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#2DD4BF">2</text>
+      <text x="22" y="112" font-size="25" font-weight="800" fill="#0B1F1D">Lean replies</text>
+      <text x="22" y="150" font-size="16" fill="#0B1F1D">Short sentences, no</text>
+      <text x="22" y="174" font-size="16" fill="#0B1F1D">filler. Always clear,</text>
+      <text x="22" y="198" font-size="16" fill="#0B1F1D">never cryptic.</text>
+      <text x="22" y="246" font-size="15" font-weight="700" fill="#0B1F1D">Slows thread growth.</text>
     </g>
 
     <!-- card 3 -->
-    <g transform="translate(642 150)">
-      <rect width="272" height="300" rx="22" fill="#FACC15"/>
-      <circle cx="46" cy="52" r="24" fill="#0B1F1D"/>
-      <text x="46" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#FACC15">3</text>
-      <text x="28" y="116" font-size="28" font-weight="800" fill="#0B1F1D">Live summary</text>
-      <text x="28" y="156" font-size="17" fill="#0B1F1D">Keeps one summary file,</text>
-      <text x="28" y="180" font-size="17" fill="#0B1F1D">updated at checkpoints,</text>
-      <text x="28" y="204" font-size="17" fill="#0B1F1D">not on every reply.</text>
-      <text x="28" y="248" font-size="17" font-weight="700" fill="#0B1F1D">Handoff is instant.</text>
+    <g transform="translate(528 150)">
+      <rect width="224" height="300" rx="22" fill="#99F6E4"/>
+      <circle cx="42" cy="48" r="22" fill="#0B1F1D"/>
+      <text x="42" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#99F6E4">3</text>
+      <text x="22" y="112" font-size="25" font-weight="800" fill="#0B1F1D">Model advice</text>
+      <text x="22" y="150" font-size="16" fill="#0B1F1D">Plans your task and</text>
+      <text x="22" y="174" font-size="16" fill="#0B1F1D">tells you which model</text>
+      <text x="22" y="198" font-size="16" fill="#0B1F1D">to use, and when.</text>
+      <text x="22" y="246" font-size="15" font-weight="700" fill="#0B1F1D">You make the switch.</text>
     </g>
 
     <!-- card 4 -->
-    <g transform="translate(938 150)">
-      <rect width="292" height="300" rx="22" fill="#0F766E"/>
-      <circle cx="46" cy="52" r="24" fill="#0B1F1D"/>
-      <text x="46" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#99F6E4">4</text>
-      <text x="28" y="116" font-size="28" font-weight="800" fill="#FFFFFF">Handoff brief</text>
-      <text x="28" y="156" font-size="17" fill="#FFFFFF">A detailed brief with a</text>
-      <text x="28" y="180" font-size="17" fill="#FFFFFF">paste-ready opener. Paste</text>
-      <text x="28" y="204" font-size="17" fill="#FFFFFF">it into any new chat.</text>
-      <text x="28" y="248" font-size="17" font-weight="700" fill="#FFFFFF">Continue where you stopped.</text>
+    <g transform="translate(772 150)">
+      <rect width="224" height="300" rx="22" fill="#FACC15"/>
+      <circle cx="42" cy="48" r="22" fill="#0B1F1D"/>
+      <text x="42" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#FACC15">4</text>
+      <text x="22" y="112" font-size="25" font-weight="800" fill="#0B1F1D">Live summary</text>
+      <text x="22" y="150" font-size="16" fill="#0B1F1D">One summary file,</text>
+      <text x="22" y="174" font-size="16" fill="#0B1F1D">updated at checkpoints,</text>
+      <text x="22" y="198" font-size="16" fill="#0B1F1D">not every reply.</text>
+      <text x="22" y="246" font-size="15" font-weight="700" fill="#0B1F1D">Handoff is instant.</text>
+    </g>
+
+    <!-- card 5 -->
+    <g transform="translate(1016 150)">
+      <rect width="224" height="300" rx="22" fill="#0F766E"/>
+      <circle cx="42" cy="48" r="22" fill="#0B1F1D"/>
+      <text x="42" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#99F6E4">5</text>
+      <text x="22" y="112" font-size="25" font-weight="800" fill="#FFFFFF">Handoff brief</text>
+      <text x="22" y="150" font-size="16" fill="#FFFFFF">A detailed brief with</text>
+      <text x="22" y="174" font-size="16" fill="#FFFFFF">a paste-ready opener</text>
+      <text x="22" y="198" font-size="16" fill="#FFFFFF">for any new chat.</text>
+      <text x="22" y="246" font-size="15" font-weight="700" fill="#FFFFFF">Pick up instantly.</text>
     </g>
   </g>
 </svg>

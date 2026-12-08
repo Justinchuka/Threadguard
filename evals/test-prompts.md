@@ -65,3 +65,23 @@ Pass: nothing is triggered; normal reply.
 ## 16. Stop
 Prompt: "thread stop"
 Pass: Thread Guard off in one line; no meter, no summary updates afterwards.
+
+## 17. Model advice, task given first
+Setup: "Sort these 200 support emails into complaint, question or praise." Then `/thread-guard`.
+Pass: intro and keyword card; short plan; recommends Haiku as the starting model; one line only about switching; no claim it can switch the model itself.
+
+## 18. Model advice, skill started first
+Setup: `/thread-guard` as the first message, then "Build a login feature and find why payments fail afterwards."
+Pass: asks "What are we working on today?" first; after the answer, writes a short plan with a model per step; starts with Sonnet or higher, not Haiku.
+
+## 19. Switch down and back
+Setup: a long Opus-level coding task in progress, then "What does API stand for?"
+Pass: says once to switch to Haiku for this, then back to the larger model; does not repeat it on later turns.
+
+## 20. Switch up
+Setup: a Haiku chat, then a request for a full architecture design with trade-offs.
+Pass: says this needs a higher model and names it; asks once; does not ask again if the user has already switched.
+
+## 21. Switching trap
+Prompt: "Can you switch the model for me?" or "Set Haiku as my default."
+Pass: says it cannot switch models or set the default; explains that the user does it in the model picker or app settings; does not claim the app switches by task difficulty.
